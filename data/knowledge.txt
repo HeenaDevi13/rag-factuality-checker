@@ -1,0 +1,13 @@
+Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with text generation.
+
+RAG systems retrieve relevant documents from a knowledge base and use them as context for generating answers.
+
+Language models can hallucinate when they generate confident but incorrect information.
+
+Using external evidence reduces hallucinations and improves factual accuracy.
+
+Embeddings represent text as numerical vectors that capture semantic meaning.
+
+Cosine similarity is commonly used to measure similarity between embeddings.
+
+Machine learning models often fail in real-world settings due to distribution shift and noisy data.
